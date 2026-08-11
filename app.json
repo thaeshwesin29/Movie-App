@@ -8,9 +8,11 @@
     "scheme": "mobilemovieapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mobilemovieapp"
     },
     "android": {
+      "package": "com.mobilemovieapp",
       "adaptiveIcon": {
         "backgroundColor": "#030014",
         "foregroundImage": "./assets/images/logo.png"
@@ -36,6 +38,14 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "appwriteEndpoint": "https://fra.cloud.appwrite.io/v1",
+      "appwriteProjectId": "6a79ac96002c2e78e74e",
+      "appwriteDatabaseId": "6a7a99fd002e670c90a8",
+      "appwriteCollectionId": "67ac6b7c003c78a5862b",
+      "appwritePlatform": "com.mobilemovieapp",
+      "movieApiKey": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkYmIyMDkzMGVhNjc2ZDcxMzAzMDY1ZjMwZmI4NGZmZCIsIm5iZiI6MTc4NjQxMDk1NC41NjQ5OTk4LCJzdWIiOiI2YTdhNzdjYWQ3ZDhjZDk3MTQyYTNiOGEiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.vuu3Vd4vQHbp37ObG9yh6Vni7Vo3j9qDPDu8iH0NS1E"
     }
   }
 }

@@ -8,16 +8,14 @@ import {
 } from "react-native";
 import { useRouter } from "expo-router";
 
-import useFetch from "@/services/usefetch";
-import { fetchMovies } from "@/services/api";
-import { getTrendingMovies } from "@/services/appwrite";
-
-import { icons } from "@/constants/icons";
-import { images } from "@/constants/images";
-
-import SearchBar from "@/components/SearchBar";
-import MovieCard from "@/components/MovieCard";
-import TrendingCard from "@/components/TrendingCard";
+import SearchBar from '@/components/SearchBar';
+import MovieCard from '@/components/MovieCard';
+import TrendingCard from '@/components/TrendingCard';
+import { icons } from '@/constants/icons';
+import { images } from '@/constants/images';
+import { fetchMovies } from '@/services/api';
+import { getTrendingMovies } from '@/services/appwrite';
+import useFetch from '@/services/useFetch';
 
 const Index = () => {
   const router = useRouter();
@@ -55,8 +53,8 @@ const Index = () => {
             color="#0000ff"
             className="mt-10 self-center"
           />
-        ) : moviesError || trendingError ? (
-          <Text>Error: {moviesError?.message || trendingError?.message}</Text>
+        ) : moviesError && !movies ? (
+          <Text>Error: {moviesError?.message}</Text>
         ) : (
           <View className="flex-1 mt-5">
             <SearchBar
